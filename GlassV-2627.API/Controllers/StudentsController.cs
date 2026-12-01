@@ -1,11 +1,7 @@
-﻿using GlassV_2627.Data;
-using GlassV_2627.DTOs.StudentDTOs;
+﻿using GlassV_2627.DTOs.StudentDTOs;
 using GlassV_2627.Filters;
-using GlassV_2627.Models;
-using GlassV_2627.Services;
 using GlassV_2627.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.FileProviders;
 
 namespace GlassV_2627.Controllers;
 
@@ -21,17 +17,17 @@ public class StudentsController : ControllerBase
     }
 
     [HttpPost]
-    public IActionResult GetAll([FromBody] StudentFilterModel filters)
+    public async Task<IActionResult> GetAll([FromBody] StudentFilterModel filters)
     {
-        var result = _service.GetAll(filters);
+        var result = await _service.GetAll(filters);
         
         return Ok(result);
     }
 
     [HttpGet]
-    public IActionResult GetOne([FromQuery] int id)
+    public async Task<IActionResult> GetOne([FromQuery] int id)
     {
-        var result = _service.GetOne(id);
+        var result = await _service.GetOne(id);
 
         if (result == null)
         {
@@ -42,10 +38,10 @@ public class StudentsController : ControllerBase
     }
 
     [HttpPost]
-    public IActionResult Create([FromBody] StudentEditDTO createStudent)
+    public async Task<IActionResult> Create([FromBody] StudentEditDTO createStudent)
     {
-        var result = _service.Create(createStudent);
-
+        var result = await _service.Create(createStudent);
+    
         if (result == null)
         {
             return BadRequest();
@@ -55,10 +51,10 @@ public class StudentsController : ControllerBase
     }
 
     [HttpPut]
-    public IActionResult Update([FromBody] StudentEditDTO updateStudent)
+    public async Task<IActionResult> Update([FromBody] StudentEditDTO updateStudent)
     {
-        var result = _service.Update(updateStudent);
-
+        var result = await _service.Update(updateStudent);
+    
         if (!result)
         {
             return BadRequest();
@@ -66,12 +62,12 @@ public class StudentsController : ControllerBase
         
         return Ok();
     }
-
+    
     [HttpDelete]
-    public IActionResult Delete([FromQuery] int id)
+    public async Task<IActionResult> Delete([FromQuery] int id)
     {
-        var result = _service.Delete(id);
-
+        var result = await _service.Delete(id);
+    
         if (!result)
         {
             return NotFound();
@@ -79,12 +75,12 @@ public class StudentsController : ControllerBase
         
         return Ok();
     }
-
+    
     [HttpPatch]
-    public IActionResult UpdateGrade([FromBody] StudentUpdateGradeDTO updateStudent)
+    public async Task<IActionResult> UpdateGrade([FromBody] StudentUpdateGradeDTO updateStudent)
     {
-        var result = _service.UpdateGrade(updateStudent);
-
+        var result = await _service.UpdateGrade(updateStudent);
+    
         if (!result)
         {
             return BadRequest();

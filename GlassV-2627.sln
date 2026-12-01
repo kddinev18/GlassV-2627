@@ -1,6 +1,16 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlassV-2627", "GlassV-2627\GlassV-2627.csproj", "{D4FD4B35-AAB0-456A-90CB-5D99C3576D77}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlassV-2627.API", "GlassV-2627.API\GlassV-2627.API.csproj", "{D4FD4B35-AAB0-456A-90CB-5D99C3576D77}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassV-2627.DataAccess", "ClassV-2627.DataAccess\ClassV-2627.DataAccess.csproj", "{245943B5-8C40-4B17-BA0A-AC50A86AFC8A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassV-2627.Interfaces", "ClassV-2627.Interfaces\ClassV-2627.Interfaces.csproj", "{FCACE6D3-6017-4CEE-8285-09A1BEF777A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassV-2627.Infrastructure", "ClassV-2627.Infrastructure\ClassV-2627.Infrastructure.csproj", "{9C740CE9-2692-4BD8-BA27-690B6843EBF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassV-2627.DomainModel", "ClassV-2627.DomainModel\ClassV-2627.DomainModel.csproj", "{B34EECB5-93AF-4AB6-8A57-880CD5C6AD04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassV-2627.Core", "ClassV-2627.Core\ClassV-2627.Core.csproj", "{B07C10EE-CB94-4378-B41E-583CC770703E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -12,5 +22,25 @@ Global
 		{D4FD4B35-AAB0-456A-90CB-5D99C3576D77}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D4FD4B35-AAB0-456A-90CB-5D99C3576D77}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D4FD4B35-AAB0-456A-90CB-5D99C3576D77}.Release|Any CPU.Build.0 = Release|Any CPU
+		{245943B5-8C40-4B17-BA0A-AC50A86AFC8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{245943B5-8C40-4B17-BA0A-AC50A86AFC8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{245943B5-8C40-4B17-BA0A-AC50A86AFC8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{245943B5-8C40-4B17-BA0A-AC50A86AFC8A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCACE6D3-6017-4CEE-8285-09A1BEF777A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCACE6D3-6017-4CEE-8285-09A1BEF777A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCACE6D3-6017-4CEE-8285-09A1BEF777A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCACE6D3-6017-4CEE-8285-09A1BEF777A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C740CE9-2692-4BD8-BA27-690B6843EBF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C740CE9-2692-4BD8-BA27-690B6843EBF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C740CE9-2692-4BD8-BA27-690B6843EBF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C740CE9-2692-4BD8-BA27-690B6843EBF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B34EECB5-93AF-4AB6-8A57-880CD5C6AD04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B34EECB5-93AF-4AB6-8A57-880CD5C6AD04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B34EECB5-93AF-4AB6-8A57-880CD5C6AD04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B34EECB5-93AF-4AB6-8A57-880CD5C6AD04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B07C10EE-CB94-4378-B41E-583CC770703E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B07C10EE-CB94-4378-B41E-583CC770703E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B07C10EE-CB94-4378-B41E-583CC770703E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B07C10EE-CB94-4378-B41E-583CC770703E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
