@@ -20,8 +20,9 @@ public class TokenService : ITokenService
         this.userManager = userManager;
     }
  
-    public async Task<string> GenerateTokenAsync(User user)
+    public async Task<string> GenerateTokenAsync(int userId)
     {
+        var user = await userManager.FindByIdAsync(userId.ToString());
         var roles = await userManager.GetRolesAsync(user);
  
         var claims = new List<Claim>
@@ -49,7 +50,7 @@ public class TokenService : ITokenService
             audience: configuration["Jwt:Audience"],
             claims: claims,
             expires: DateTime.UtcNow.AddMinutes(
-                configuration.GetValue<int>("Jwt:ExpirationMinutes")),
+                configuration.GetValue<int>("Jwt:ExpirationInMinutes")),
             signingCredentials: credentials);
  
         return new JwtSecurityTokenHandler().WriteToken(token);

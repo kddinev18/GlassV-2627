@@ -1,6 +1,6 @@
 ﻿namespace ClassV_2627.Interfaces;
 
-public class ITokenService
+public interface ITokenService
 {
-    
+    public Task<string> GenerateTokenAsync(int userId);
 }

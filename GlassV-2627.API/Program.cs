@@ -1,5 +1,6 @@
 using System.Security.Claims;
 using System.Text;
+using ClassV_2627.Interfaces;
 using GlassV_2627.Data;
 using GlassV_2627.Models;
 using GlassV_2627.Services;
@@ -31,6 +32,8 @@ public class Program
 
         builder.Services.AddScoped<IStudentService, StudentService>();
         builder.Services.AddScoped<ITeacherService, TeacherService>();
+        builder.Services.AddScoped<ITokenService, TokenService>();
+        builder.Services.AddScoped<IAuthenticationService, AuthenticationService>();
 
         builder.Services
             .AddIdentityCore<User>(options =>
@@ -88,6 +91,7 @@ public class Program
 
         app.UseHttpsRedirection();
 
+        app.UseAuthentication();
         app.UseAuthorization();
 
         app.MapControllers();

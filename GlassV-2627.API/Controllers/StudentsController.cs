@@ -1,12 +1,14 @@
 ﻿using GlassV_2627.DTOs.StudentDTOs;
 using GlassV_2627.Filters;
 using GlassV_2627.Services.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GlassV_2627.Controllers;
 
 [ApiController]
 [Route("api/[controller]/[action]")]
+[Authorize(Roles = "User")]
 public class StudentsController : ControllerBase
 {
     private readonly IStudentService _service;
